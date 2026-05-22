@@ -1,0 +1,54 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Complete Guitar Masterclass",
+      "slug": "complete-guitar-masterclass",
+      "description": "Learn acoustic and electric guitar from beginner to advanced level with practical sessions and live practice.",
+      "price": 2999,
+      "instructor": "Arjun Mehra",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d"
+    },
+    {
+      "id": 2,
+      "title": "Professional Vocal Training",
+      "slug": "professional-vocal-training",
+      "description": "Improve your singing skills, breathing techniques, and vocal control with expert guidance.",
+      "price": 3499,
+      "instructor": "Priya Kapoor",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81"
+    },
+    {
+      "id": 3,
+      "title": "Piano & Keyboard Essentials",
+      "slug": "piano-keyboard-essentials",
+      "description": "Master piano basics, chords, scales, and melodies through interactive lessons.",
+      "price": 2799,
+      "instructor": "Rahul Verma",
+      "isFeatured": false,
+      "image": "https://images.unsplash.com/photo-1507838153414-b4b713384a76"
+    },
+    {
+      "id": 4,
+      "title": "Drums Rhythm & Beats",
+      "slug": "drums-rhythm-beats",
+      "description": "Learn rhythm patterns, drum coordination, and performance techniques from scratch.",
+      "price": 2599,
+      "instructor": "Kabir Singh",
+      "isFeatured": false,
+      "image": "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7"
+    },
+    {
+      "id": 5,
+      "title": "Music Production Complete Guide",
+      "slug": "music-production-complete-guide",
+      "description": "Create, mix, and produce professional-quality music using modern music production software.",
+      "price": 4999,
+      "instructor": "Ayesha Khan",
+      "isFeatured": true,
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f"
+    }
+  ]
+}
